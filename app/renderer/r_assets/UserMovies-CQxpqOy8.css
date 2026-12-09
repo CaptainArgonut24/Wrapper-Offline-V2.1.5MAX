@@ -1,0 +1,1 @@
+tr.movie td.title img{width:initial}table.list_tree tbody tr.movie td.title img{width:calc(calc(calc(var(--f3040a1c) - 20px) / 9) * 16)}

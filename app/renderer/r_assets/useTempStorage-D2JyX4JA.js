@@ -1,0 +1,1 @@
+class s{constructor(){this.storage=new Map}static get instance(){return this._instance||(this._instance=new s),this._instance}store(t,e){this.storage.set(t,e)}retrieve(t){const e=this.storage.get(t);return this.storage.delete(t),e}}function n(){return s.instance}export{n as u};
